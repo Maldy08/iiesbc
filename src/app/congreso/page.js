@@ -78,15 +78,20 @@ const PROGRAMA = [
       { hora: "8:00 – 8:45", titulo: "Fotografía de generaciones", lista: GENERACIONES },
       { hora: "9:00 – 9:15", titulo: "Inauguración", texto: "Palabras del Rector del IIESBC, Dr. Rafael López Oñate." },
       {
-        hora: "9:15 – 12:15",
+        hora: "9:15 – 11:15",
         titulo: "Conferencias",
         texto: "Dra. Lorena Velez García, Dra. Celia Noemi Olmedo Noguera y M.C. Rodolfo Urbalejo Gallego.",
         destacado: true,
       },
       {
-        hora: "12:30 – 14:00",
+        hora: "11:30 – 13:00",
         titulo: "Conversatorios",
         texto: "Participación de especialistas en diferentes disciplinas, tales como administración privada, sociedad civil, políticas públicas, medio ambiente, tecnologías, asociaciones civiles y educación.",
+      },
+      {
+        hora: "13:15 – 14:15",
+        titulo: "Ponencias",
+        texto: "Exposición del avance de proyectos de investigación.",
       },
       {
         hora: "14:15 – 15:15",
@@ -388,7 +393,7 @@ export default function CongresoPage() {
       <section className="relative py-24 lg:py-32 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="max-w-3xl mb-14">
-            <SectionHeader eyebrow="Viernes 4 de diciembre · 12:30 h">
+            <SectionHeader eyebrow="Viernes 4 de diciembre · 11:30 h">
               <span className="text-[#66822c]">Conversatorios</span>
             </SectionHeader>
             <p className="text-lg text-[#4a5240] leading-relaxed text-pretty">
